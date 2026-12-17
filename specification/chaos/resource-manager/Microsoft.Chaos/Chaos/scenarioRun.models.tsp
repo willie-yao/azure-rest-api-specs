@@ -146,7 +146,7 @@ model ScenarioRunProperties {
   warnings?: ScenarioRunWarning[];
 
   /**
-   * Business errors from fault injection — permission and resource state issues.
+   * Business errors encountered during the scenario run, including permission, resource state, and fault cleanup failures when a run fails or is canceled.
    */
   @visibility(Lifecycle.Read)
   executionErrors?: ScenarioErrors;
